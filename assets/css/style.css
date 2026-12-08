@@ -1,40 +1,24 @@
+/* Memuat stylesheet dasar dari versi sebelum penyesuaian responsif. */
+@import url("https://cdn.jsdelivr.net/gh/SiapaHamdhan123/hamdhan@35db0c6c24eb3206f0f781bdf1df5a26662e29fa/assets/css/style.css");
 
-/* =====================================================
-   PORTOFOLIO TAMBAHAN — PEMERIKSAAN & PERBAIKAN
-   - Memperbaiki overflow mobile
-   - Menjaga welcome screen aman di layar kecil
-   - Menambah fallback aset gambar
-   - Menyamarkan kartu dan modal agar lebih stabil
-===================================================== */
-
+/* Penyesuaian responsif dan perbaikan tampilan layar kecil. */
 img{max-width:100%}
-
-.welcome-screen{box-sizing:border-box}
+.welcome-screen,.welcome-card{box-sizing:border-box}
 .welcome-card{max-height:calc(100dvh - 3rem);overflow-y:auto}
-
 .navbar>.container{gap:.5rem}
 .navbar-collapse{min-width:0}
-
 .hero{overflow:hidden}
 .status,.deck{max-width:100%}
 .status{line-height:1.35}
-
 .collage{width:min(100%,430px)}
 .portrait{width:min(75vw,320px)}
-
 .skill-spotlight{max-width:100%}
 .spotlight-controls button{flex:none}
-
-.unit-btn{min-width:0}
-.u-txt{min-width:0}
+.unit-btn,.u-txt,.facts>div,.edu-card,.contact-links li{min-width:0}
 .u-tease{overflow-wrap:anywhere}
-
-.facts>div,.edu-card,.contact-links li{min-width:0}
 .edu-card>*{min-width:0}
-
 .cert{height:100%}
 .cert img{object-fit:contain}
-
 .modal-dialog{margin:.75rem}
 .modal-body{padding:1rem}
 
@@ -56,7 +40,6 @@ img{max-width:100%}
   .stat{min-width:0;padding:.55rem .55rem .65rem;text-align:center}
   .stat b{font-size:1.65rem}
   .stat span{font-size:.76rem}
-
   .welcome-screen{padding:.75rem}
   .welcome-card{max-height:calc(100dvh - 1.5rem);padding:1.35rem 1rem;border-radius:22px}
   .welcome-avatar{width:82px;height:82px;margin-bottom:.85rem}
@@ -65,19 +48,15 @@ img{max-width:100%}
   .welcome-card h1{font-size:clamp(2.35rem,13vw,3.7rem)}
   .welcome-copy{margin:.9rem auto 1.1rem;font-size:.9rem;line-height:1.55}
   .welcome-foot{margin-top:1.15rem;font-size:.65rem}
-
   .skill-spotlight{box-shadow:4px 5px 0 color-mix(in srgb,var(--blue) 55%,var(--surface))}
-  .spotlight-top{padding:.55rem .65rem;font-size:.72rem}
-  .spotlight-bottom{padding:.55rem .65rem}
+  .spotlight-top,.spotlight-bottom{padding:.55rem .65rem}
   .spotlight-content{gap:.75rem}
-
   .rack-wrap{padding-top:.25rem}
   .rack-title{font-size:1.45rem}
   .rack-sub{font-size:.88rem}
   .rack-wrap>.container>.d-flex:first-child{align-items:flex-start!important}
   .rack-wrap>.container>.d-flex:first-child>div:last-child{width:100%}
   .rack-wrap>.container>.d-flex:first-child .mini-btn{flex:1}
-
   .unit-btn{grid-template-columns:auto minmax(0,1fr) auto}
   .unit-btn>.led{display:none}
   .u-ico{grid-column:1}
@@ -86,24 +65,18 @@ img{max-width:100%}
   .u-title{font-size:1.18rem}
   .u-tease{font-size:.82rem}
   .u-plus{width:1.85rem;height:1.85rem}
-
-  .facts{grid-template-columns:1fr}
-  .skills{grid-template-columns:1fr}
+  .facts,.skills{grid-template-columns:1fr}
   .skill-img{aspect-ratio:16/8}
-
   .edu li{padding-left:2.25rem}
   .edu-card{grid-template-columns:56px minmax(0,1fr);gap:.7rem;padding:.75rem}
   .edu img{width:56px;height:56px}
   .edu h3{font-size:1.05rem}
   .edu time{grid-column:2;font-size:.78rem}
-
   .proj h3{font-size:1.22rem}
   .proj-detail{padding-inline:1rem}
-
   .cert span{font-size:.86rem}
   .bigmail{font-size:1.25rem}
   .contact-links a{font-size:1rem}
-
   .colophon{font-size:.78rem}
   .to-top{right:.65rem;bottom:.65rem;width:2.75rem;height:2.75rem}
 }
@@ -116,5 +89,4 @@ img{max-width:100%}
   .welcome-foot{margin-top:.7rem}
 }
 
-/* Pertahankan gambar tetap proporsional jika file aset belum tersedia */
 img:not([src]),img[src=""]{visibility:hidden}
